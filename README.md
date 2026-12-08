@@ -154,7 +154,7 @@ open dashboard/dashboard_dijkstra.html
 | Bandar Abdullah Alsarwani | [@BandarAlsarwani](https://github.com/BandarAlsarwani) |
 | Hamzah Khaled Sherbini | — |
 | Anas Mohammed Alahmdi | [@DSAnasAlahmdi](https://github.com/DSAnasAlahmdi) |
-| Ahmed Nawaf Almufrraji | — |
+| Ahmed Nawaf Almufrraji | [@AhmedAlmufarriji](https://github.com/AhmedAlmufarriji) |
 
 **Supervisor**: Dr. Mohammed Halawani — mkhalawani@uqu.edu.sa  
 **Department**: Data Science, College of Computing, Umm Al-Qura University
